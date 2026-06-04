@@ -1,0 +1,18 @@
+bilibili:
+  # 从浏览器复制 B 站 Cookie。至少通常需要 SESSDATA、bili_jct、DedeUserID。
+  cookie: "SESSDATA=请替换; bili_jct=请替换; DedeUserID=请替换"
+  # 你的 B 站 UID。
+  user_id: "请替换为你的UID"
+
+sync:
+  interval_minutes: 5
+  # 第一版建议保持 false，避免首次启动就批量下载大量视频。
+  auto_download: false
+  page_size: 20
+
+storage:
+  data_dir: "./data"
+
+download:
+  # 需要本机安装 ffmpeg 才能稳定合并音视频。
+  quality: "bestvideo+bestaudio/best"

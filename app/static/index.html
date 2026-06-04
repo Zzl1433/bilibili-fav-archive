@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>B站收藏夹备份</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>B站收藏夹备份</h1>
+        <p id="statusText">正在读取本地归档状态...</p>
+      </div>
+      <button id="syncBtn" type="button">立即同步</button>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <div class="searchBox">
+          <input id="searchInput" type="search" placeholder="搜索标题、UP主、简介" />
+        </div>
+        <nav id="favoriteList" class="favoriteList"></nav>
+      </aside>
+
+      <section class="content">
+        <div class="toolbar">
+          <strong id="videoCount">0 个视频</strong>
+          <span id="activeFilter">全部收藏夹</span>
+        </div>
+        <div id="videoGrid" class="videoGrid"></div>
+      </section>
+    </main>
+
+    <dialog id="detailDialog">
+      <article id="detailContent"></article>
+      <form method="dialog">
+        <button type="submit">关闭</button>
+      </form>
+    </dialog>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
